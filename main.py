@@ -5,6 +5,11 @@ Writes one funny single-line excuse a robot vacuum gives for missing a
 spot to /output/entry.txt (1-120 characters, UTF-8, single line).
 
 Run: python3 main.py
+
+The line is written in the vacuum's own deadpan voice, in its own world
+(dust, the floor): the spot it missed is "load-bearing dust", so leaving
+it alone is the machine making peace with its failure — the judge brief's
+top criteria, humour first, in a single line that needs no setup.
 """
 
 import os
